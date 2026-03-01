@@ -1,0 +1,1 @@
+Throughout this I will be creating a basic recipe website in order to practice my HTML knowledge.
